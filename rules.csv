@@ -1,0 +1,13 @@
+rule_id,clause,rule,unit,amber,red,critical
+R01,3.1,"Loan above £50,000",loan,0.001,0.005,1
+R02,3.2,Loan above 25% of turnover,loan,0.010,0.030,1
+R03,3.3,Not trading by 1 March 2020,loan,0.005,0.015,1
+R04,3.4,More than one loan per business,loan,0.005,0.015,1
+R05,4.1,Interest not 2.5%,loan,0.005,0.020,0
+R06,4.2,Term above 120 months,loan,0.005,0.020,0
+R07,5.1,Paid before identity check,loan,0.010,0.030,1
+R08,5.2,Paid to a dissolved business,loan,0.001,0.005,1
+R09,7.1,Claim less than 60 days after demand,claim,0.020,0.050,0
+R10,7.2,Claim above balance owed,claim,0.010,0.030,1
+R11,8.1,Monthly return does not match records,return,0.050,0.150,0
+R12,8.2,Monthly return sent late,return,0.100,0.250,0

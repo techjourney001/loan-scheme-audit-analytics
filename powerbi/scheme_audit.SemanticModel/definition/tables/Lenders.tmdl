@@ -1,0 +1,21 @@
+table Lenders
+	lineageTag: 61aa16b2-87a4-5e0f-a13e-f5b9d5777f40
+
+	column lender
+		dataType: string
+		lineageTag: 8a73a326-e2d0-5f4a-859d-a3be99ecd493
+		summarizeBy: none
+		sourceColumn: lender
+
+		annotation SummarizationSetBy = User
+
+	partition Lenders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "model\\lenders.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Headers, {"lender"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"lender", type text}}, "en-GB")
+				in
+				    Typed

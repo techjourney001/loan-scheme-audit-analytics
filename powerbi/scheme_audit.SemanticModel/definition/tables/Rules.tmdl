@@ -1,0 +1,46 @@
+table Rules
+	lineageTag: acfb4917-5027-5339-9e23-958fcbe5518d
+
+	column rule_id
+		dataType: string
+		lineageTag: 331a9205-c4b6-55dc-94d8-f9b261aa11ec
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = User
+
+	column clause
+		dataType: string
+		lineageTag: 737bd37e-7b24-5f61-9706-a7978d4b03f9
+		summarizeBy: none
+		sourceColumn: clause
+
+		annotation SummarizationSetBy = User
+
+	column rule
+		dataType: string
+		lineageTag: aa7b90aa-d052-5382-b297-07fa3f8d2c3b
+		summarizeBy: none
+		sourceColumn: rule
+		sortByColumn: rule_id
+
+		annotation SummarizationSetBy = User
+
+	column critical
+		dataType: int64
+		lineageTag: 8b35bdef-8b08-5a59-beb3-a46671a94045
+		summarizeBy: none
+		sourceColumn: critical
+
+		annotation SummarizationSetBy = User
+
+	partition Rules = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "model\\rules.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Headers, {"rule_id", "clause", "rule", "critical"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"rule_id", type text}, {"clause", type text}, {"rule", type text}, {"critical", Int64.Type}}, "en-GB")
+				in
+				    Typed

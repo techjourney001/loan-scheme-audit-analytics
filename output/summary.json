@@ -1,0 +1,27 @@
+{
+  "loans": 40000,
+  "money_lent": 965751422,
+  "breaches": 1219,
+  "loans_with_a_breach": 1186,
+  "status": {
+    "Green": 77,
+    "Amber": 11,
+    "Red": 8
+  },
+  "critical_red": 4,
+  "second_loans": 150,
+  "second_loans_no_single_lender_could_see": 123,
+  "file_review": {
+    "items": 180,
+    "items_with_errors": 11,
+    "error_rate": 0.0489,
+    "upper_limit_rate": 0.0842,
+    "estimated_error": 47191919,
+    "upper_limit": 81274485,
+    "rate_if_targeted_items_were_mixed_in": 0.1352
+  },
+  "targeted_files": {
+    "items": 80,
+    "items_with_errors": 33
+  }
+}

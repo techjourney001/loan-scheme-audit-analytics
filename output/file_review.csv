@@ -1,0 +1,261 @@
+item,sample,loan_id,lender,amount,reason,supported_amount,result
+1,Random,L029996,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+2,Random,L033649,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+3,Random,L029666,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+4,Random,L003384,Oak Bank,30200.0,"Chosen by value, one pound in every 5,365,286",30200.0,Supported
+5,Random,L027850,Alder Bank,25500.0,"Chosen by value, one pound in every 5,365,286",25500.0,Supported
+6,Random,L022910,Oak Bank,5600.0,"Chosen by value, one pound in every 5,365,286",5600.0,Supported
+7,Random,L002917,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+8,Random,L030091,Alder Bank,24200.0,"Chosen by value, one pound in every 5,365,286",24200.0,Supported
+9,Random,L022491,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+10,Random,L011426,Birch Finance,43100.0,"Chosen by value, one pound in every 5,365,286",43100.0,Supported
+11,Random,L008436,Maple Lending,22200.0,"Chosen by value, one pound in every 5,365,286",22200.0,Supported
+12,Random,L004550,Maple Lending,9000.0,"Chosen by value, one pound in every 5,365,286",9000.0,Supported
+13,Random,L026321,Cedar Bank,35100.0,"Chosen by value, one pound in every 5,365,286",35100.0,Supported
+14,Random,L021318,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+15,Random,L017401,Oak Bank,30000.0,"Chosen by value, one pound in every 5,365,286",30000.0,Supported
+16,Random,L018507,Oak Bank,25400.0,"Chosen by value, one pound in every 5,365,286",25400.0,Supported
+17,Random,L000427,Alder Bank,25500.0,"Chosen by value, one pound in every 5,365,286",25500.0,Supported
+18,Random,L022699,Oak Bank,33100.0,"Chosen by value, one pound in every 5,365,286",33100.0,Supported
+19,Random,L003598,Alder Bank,22600.0,"Chosen by value, one pound in every 5,365,286",22600.0,Supported
+20,Random,L039970,Cedar Bank,20100.0,"Chosen by value, one pound in every 5,365,286",20100.0,Supported
+21,Random,L001769,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+22,Random,L003470,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+23,Random,L019353,Rowan Finance,21300.0,"Chosen by value, one pound in every 5,365,286",21300.0,Supported
+24,Random,L034459,Hazel Bank,33300.0,"Chosen by value, one pound in every 5,365,286",33300.0,Supported
+25,Random,L027384,Birch Finance,10800.0,"Chosen by value, one pound in every 5,365,286",10800.0,Supported
+26,Random,L035434,Hazel Bank,19900.0,"Chosen by value, one pound in every 5,365,286",19900.0,Supported
+27,Random,L036320,Maple Lending,18500.0,"Chosen by value, one pound in every 5,365,286",18500.0,Supported
+28,Random,L000665,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+29,Random,L009437,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+30,Random,L016213,Cedar Bank,14500.0,"Chosen by value, one pound in every 5,365,286",14500.0,Supported
+31,Random,L000114,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+32,Random,L002340,Elm Capital,47100.0,"Chosen by value, one pound in every 5,365,286",47100.0,Supported
+33,Random,L039228,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+34,Random,L007179,Cedar Bank,5700.0,"Chosen by value, one pound in every 5,365,286",5700.0,Supported
+35,Random,L032168,Elm Capital,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+36,Random,L003084,Alder Bank,15400.0,"Chosen by value, one pound in every 5,365,286",15400.0,Supported
+37,Random,L037462,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+38,Random,L015334,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+39,Random,L010163,Alder Bank,26100.0,"Chosen by value, one pound in every 5,365,286",26100.0,Supported
+40,Random,L007700,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+41,Random,L028506,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+42,Random,L033288,Birch Finance,12100.0,"Chosen by value, one pound in every 5,365,286",12100.0,Supported
+43,Random,L021122,Oak Bank,55000.0,"Chosen by value, one pound in every 5,365,286",55000.0,Supported
+44,Random,L021327,Oak Bank,22500.0,"Chosen by value, one pound in every 5,365,286",22500.0,Supported
+45,Random,L016331,Hazel Bank,31900.0,"Chosen by value, one pound in every 5,365,286",31900.0,Supported
+46,Random,L016607,Oak Bank,27700.0,"Chosen by value, one pound in every 5,365,286",27700.0,Supported
+47,Random,L033902,Alder Bank,29800.0,"Chosen by value, one pound in every 5,365,286",29800.0,Supported
+48,Random,L038158,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+49,Random,L038298,Alder Bank,8500.0,"Chosen by value, one pound in every 5,365,286",8500.0,Supported
+50,Random,L024212,Elm Capital,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+51,Random,L034632,Hazel Bank,36000.0,"Chosen by value, one pound in every 5,365,286",36000.0,Supported
+52,Random,L001244,Cedar Bank,24400.0,"Chosen by value, one pound in every 5,365,286",24400.0,Supported
+53,Random,L034372,Oak Bank,44000.0,"Chosen by value, one pound in every 5,365,286",44000.0,Supported
+54,Random,L009003,Birch Finance,17000.0,"Chosen by value, one pound in every 5,365,286",17000.0,Supported
+55,Random,L036482,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",16929.42,Not fully supported
+56,Random,L019429,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+57,Random,L028510,Cedar Bank,17000.0,"Chosen by value, one pound in every 5,365,286",17000.0,Supported
+58,Random,L024159,Cedar Bank,10800.0,"Chosen by value, one pound in every 5,365,286",10800.0,Supported
+59,Random,L038594,Alder Bank,34000.0,"Chosen by value, one pound in every 5,365,286",34000.0,Supported
+60,Random,L033992,Elm Capital,50000.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+61,Random,L038683,Hazel Bank,15700.0,"Chosen by value, one pound in every 5,365,286",15700.0,Supported
+62,Random,L024180,Oak Bank,38300.0,"Chosen by value, one pound in every 5,365,286",38300.0,Supported
+63,Random,L038259,Maple Lending,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+64,Random,L021621,Alder Bank,7200.0,"Chosen by value, one pound in every 5,365,286",7200.0,Supported
+65,Random,L001202,Cedar Bank,14400.0,"Chosen by value, one pound in every 5,365,286",14400.0,Supported
+66,Random,L008275,Alder Bank,24200.0,"Chosen by value, one pound in every 5,365,286",24200.0,Supported
+67,Random,L002664,Oak Bank,30100.0,"Chosen by value, one pound in every 5,365,286",30100.0,Supported
+68,Random,L029416,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+69,Random,L015259,Birch Finance,18100.0,"Chosen by value, one pound in every 5,365,286",18100.0,Supported
+70,Random,L027953,Alder Bank,32400.0,"Chosen by value, one pound in every 5,365,286",32400.0,Supported
+71,Random,L033365,Elm Capital,31200.0,"Chosen by value, one pound in every 5,365,286",31200.0,Supported
+72,Random,L020043,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+73,Random,L032551,Cedar Bank,27700.0,"Chosen by value, one pound in every 5,365,286",27700.0,Supported
+74,Random,L010694,Alder Bank,35500.0,"Chosen by value, one pound in every 5,365,286",35500.0,Supported
+75,Random,L028275,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+76,Random,L011106,Rowan Finance,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+77,Random,L035444,Rowan Finance,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+78,Random,L006640,Oak Bank,17200.0,"Chosen by value, one pound in every 5,365,286",17200.0,Supported
+79,Random,L025177,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+80,Random,L023416,Hazel Bank,31700.0,"Chosen by value, one pound in every 5,365,286",31700.0,Supported
+81,Random,L013574,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+82,Random,L021019,Cedar Bank,17600.0,"Chosen by value, one pound in every 5,365,286",14789.54,Not fully supported
+83,Random,L011881,Hazel Bank,49100.0,"Chosen by value, one pound in every 5,365,286",49100.0,Supported
+84,Random,L038290,Hazel Bank,35300.0,"Chosen by value, one pound in every 5,365,286",35300.0,Supported
+85,Random,L021891,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+86,Random,L008613,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+87,Random,L029872,Alder Bank,42900.0,"Chosen by value, one pound in every 5,365,286",42900.0,Supported
+88,Random,L032561,Maple Lending,10100.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+89,Random,L010502,Cedar Bank,26100.0,"Chosen by value, one pound in every 5,365,286",26100.0,Supported
+90,Random,L010910,Hazel Bank,34500.0,"Chosen by value, one pound in every 5,365,286",34500.0,Supported
+91,Random,L025117,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+92,Random,L021464,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+93,Random,L029577,Oak Bank,3900.0,"Chosen by value, one pound in every 5,365,286",3900.0,Supported
+94,Random,L007587,Oak Bank,43000.0,"Chosen by value, one pound in every 5,365,286",43000.0,Supported
+95,Random,L010046,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+96,Random,L005957,Elm Capital,50000.0,"Chosen by value, one pound in every 5,365,286",13241.1,Not fully supported
+97,Random,L020814,Birch Finance,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+98,Random,L021853,Alder Bank,14100.0,"Chosen by value, one pound in every 5,365,286",14100.0,Supported
+99,Random,L011437,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+100,Random,L010123,Alder Bank,35000.0,"Chosen by value, one pound in every 5,365,286",35000.0,Supported
+101,Random,L018776,Hazel Bank,19600.0,"Chosen by value, one pound in every 5,365,286",19600.0,Supported
+102,Random,L013159,Rowan Finance,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+103,Random,L010752,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+104,Random,L033169,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+105,Random,L007244,Elm Capital,15200.0,"Chosen by value, one pound in every 5,365,286",15200.0,Supported
+106,Random,L003995,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+107,Random,L019309,Elm Capital,14900.0,"Chosen by value, one pound in every 5,365,286",14900.0,Supported
+108,Random,L023985,Alder Bank,10700.0,"Chosen by value, one pound in every 5,365,286",10700.0,Supported
+109,Random,L007595,Cedar Bank,18500.0,"Chosen by value, one pound in every 5,365,286",18500.0,Supported
+110,Random,L013505,Elm Capital,37000.0,"Chosen by value, one pound in every 5,365,286",28137.99,Not fully supported
+111,Random,L030563,Maple Lending,33800.0,"Chosen by value, one pound in every 5,365,286",33800.0,Supported
+112,Random,L001623,Cedar Bank,37400.0,"Chosen by value, one pound in every 5,365,286",37400.0,Supported
+113,Random,L027714,Cedar Bank,4700.0,"Chosen by value, one pound in every 5,365,286",4700.0,Supported
+114,Random,L005192,Alder Bank,44500.0,"Chosen by value, one pound in every 5,365,286",44500.0,Supported
+115,Random,L007547,Alder Bank,9000.0,"Chosen by value, one pound in every 5,365,286",9000.0,Supported
+116,Random,L022184,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+117,Random,L015255,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+118,Random,L010927,Alder Bank,33500.0,"Chosen by value, one pound in every 5,365,286",33500.0,Supported
+119,Random,L029932,Birch Finance,41800.0,"Chosen by value, one pound in every 5,365,286",41800.0,Supported
+120,Random,L015171,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+121,Random,L032936,Cedar Bank,28500.0,"Chosen by value, one pound in every 5,365,286",28500.0,Supported
+122,Random,L005251,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+123,Random,L022012,Alder Bank,6200.0,"Chosen by value, one pound in every 5,365,286",6200.0,Supported
+124,Random,L017019,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+125,Random,L033520,Elm Capital,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+126,Random,L033501,Cedar Bank,34300.0,"Chosen by value, one pound in every 5,365,286",34300.0,Supported
+127,Random,L020978,Cedar Bank,10600.0,"Chosen by value, one pound in every 5,365,286",10600.0,Supported
+128,Random,L006199,Alder Bank,21300.0,"Chosen by value, one pound in every 5,365,286",21300.0,Supported
+129,Random,L016046,Alder Bank,18900.0,"Chosen by value, one pound in every 5,365,286",18900.0,Supported
+130,Random,L036563,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+131,Random,L038981,Alder Bank,25900.0,"Chosen by value, one pound in every 5,365,286",25900.0,Supported
+132,Random,L005774,Cedar Bank,32000.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+133,Random,L015537,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+134,Random,L032758,Cedar Bank,24200.0,"Chosen by value, one pound in every 5,365,286",24200.0,Supported
+135,Random,L009951,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+136,Random,L031279,Hazel Bank,20100.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+137,Random,L031259,Hazel Bank,10800.0,"Chosen by value, one pound in every 5,365,286",10800.0,Supported
+138,Random,L021350,Maple Lending,44300.0,"Chosen by value, one pound in every 5,365,286",44300.0,Supported
+139,Random,L030383,Hazel Bank,22000.0,"Chosen by value, one pound in every 5,365,286",22000.0,Supported
+140,Random,L035361,Elm Capital,21900.0,"Chosen by value, one pound in every 5,365,286",21900.0,Supported
+141,Random,L024578,Hazel Bank,27300.0,"Chosen by value, one pound in every 5,365,286",27300.0,Supported
+142,Random,L020119,Hazel Bank,37700.0,"Chosen by value, one pound in every 5,365,286",37700.0,Supported
+143,Random,L003333,Alder Bank,25500.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+144,Random,L012560,Oak Bank,15000.0,"Chosen by value, one pound in every 5,365,286",15000.0,Supported
+145,Random,L017912,Hazel Bank,11300.0,"Chosen by value, one pound in every 5,365,286",11300.0,Supported
+146,Random,L004623,Alder Bank,6900.0,"Chosen by value, one pound in every 5,365,286",6900.0,Supported
+147,Random,L023685,Cedar Bank,8600.0,"Chosen by value, one pound in every 5,365,286",8600.0,Supported
+148,Random,L039816,Alder Bank,46500.0,"Chosen by value, one pound in every 5,365,286",46500.0,Supported
+149,Random,L030416,Alder Bank,9000.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+150,Random,L011186,Elm Capital,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+151,Random,L016785,Oak Bank,55000.0,"Chosen by value, one pound in every 5,365,286",55000.0,Supported
+152,Random,L029739,Hazel Bank,17500.0,"Chosen by value, one pound in every 5,365,286",17500.0,Supported
+153,Random,L032034,Birch Finance,31300.0,"Chosen by value, one pound in every 5,365,286",31300.0,Supported
+154,Random,L000456,Hazel Bank,10100.0,"Chosen by value, one pound in every 5,365,286",10100.0,Supported
+155,Random,L008172,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+156,Random,L006270,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+157,Random,L008127,Maple Lending,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+158,Random,L034405,Hazel Bank,33900.0,"Chosen by value, one pound in every 5,365,286",33900.0,Supported
+159,Random,L030871,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+160,Random,L015769,Hazel Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+161,Random,L015395,Rowan Finance,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+162,Random,L031238,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+163,Random,L012748,Elm Capital,33000.0,"Chosen by value, one pound in every 5,365,286",33000.0,Supported
+164,Random,L020345,Alder Bank,34700.0,"Chosen by value, one pound in every 5,365,286",34700.0,Supported
+165,Random,L020397,Oak Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+166,Random,L032844,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+167,Random,L027711,Hazel Bank,5400.0,"Chosen by value, one pound in every 5,365,286",5400.0,Supported
+168,Random,L036203,Maple Lending,15600.0,"Chosen by value, one pound in every 5,365,286",15600.0,Supported
+169,Random,L031898,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+170,Random,L038565,Cedar Bank,29300.0,"Chosen by value, one pound in every 5,365,286",0.0,Not fully supported
+171,Random,L002502,Rowan Finance,17900.0,"Chosen by value, one pound in every 5,365,286",17900.0,Supported
+172,Random,L029604,Oak Bank,45100.0,"Chosen by value, one pound in every 5,365,286",45100.0,Supported
+173,Random,L033476,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+174,Random,L020276,Cedar Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+175,Random,L033348,Alder Bank,50000.0,"Chosen by value, one pound in every 5,365,286",50000.0,Supported
+176,Random,L027010,Cedar Bank,16700.0,"Chosen by value, one pound in every 5,365,286",16700.0,Supported
+177,Random,L037646,Alder Bank,15000.0,"Chosen by value, one pound in every 5,365,286",15000.0,Supported
+178,Random,L029886,Hazel Bank,36200.0,"Chosen by value, one pound in every 5,365,286",36200.0,Supported
+179,Random,L029252,Rowan Finance,4200.0,"Chosen by value, one pound in every 5,365,286",4200.0,Supported
+180,Random,L005811,Alder Bank,24600.0,"Chosen by value, one pound in every 5,365,286",24600.0,Supported
+181,Targeted,L002982,Alder Bank,50000.0,Paid before identity check,0.0,Not fully supported
+182,Targeted,L003442,Alder Bank,50000.0,Paid to a dissolved business,50000.0,Supported
+183,Targeted,L005674,Alder Bank,50000.0,More than one loan per business,50000.0,Supported
+184,Targeted,L013644,Alder Bank,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+185,Targeted,L014019,Alder Bank,50000.0,Not trading by 1 March 2020,50000.0,Supported
+186,Targeted,L015363,Alder Bank,50000.0,Paid before identity check,50000.0,Supported
+187,Targeted,L016849,Alder Bank,50000.0,More than one loan per business,50000.0,Supported
+188,Targeted,L017456,Alder Bank,50000.0,More than one loan per business,50000.0,Supported
+189,Targeted,L019232,Alder Bank,50000.0,Paid before identity check,0.0,Not fully supported
+190,Targeted,L029540,Alder Bank,50000.0,Paid before identity check,23477.34,Not fully supported
+191,Targeted,L023129,Birch Finance,24700.0,Not trading by 1 March 2020; Paid before identity check,24700.0,Supported
+192,Targeted,L010962,Birch Finance,50000.0,Paid before identity check,41786.81,Not fully supported
+193,Targeted,L017883,Birch Finance,50000.0,Paid before identity check,0.0,Not fully supported
+194,Targeted,L019109,Birch Finance,50000.0,Paid before identity check,0.0,Not fully supported
+195,Targeted,L019587,Birch Finance,50000.0,Paid before identity check,50000.0,Supported
+196,Targeted,L024437,Birch Finance,50000.0,Paid before identity check,0.0,Not fully supported
+197,Targeted,L026793,Birch Finance,50000.0,More than one loan per business,50000.0,Supported
+198,Targeted,L029855,Birch Finance,50000.0,Paid before identity check,24032.58,Not fully supported
+199,Targeted,L029808,Birch Finance,47000.0,Paid before identity check,47000.0,Supported
+200,Targeted,L029698,Birch Finance,45800.0,Paid before identity check,45800.0,Supported
+201,Targeted,L015925,Cedar Bank,33500.0,Interest not 2.5%; Paid to a dissolved business,33500.0,Supported
+202,Targeted,L035274,Cedar Bank,29200.0,Interest not 2.5%; Paid before identity check,0.0,Not fully supported
+203,Targeted,L022461,Cedar Bank,17900.0,Interest not 2.5%; More than one loan per business,17900.0,Supported
+204,Targeted,L026715,Cedar Bank,15400.0,Interest not 2.5%; Paid before identity check,6362.2,Not fully supported
+205,Targeted,L000226,Cedar Bank,50000.0,Paid before identity check,0.0,Not fully supported
+206,Targeted,L000888,Cedar Bank,50000.0,More than one loan per business,50000.0,Supported
+207,Targeted,L003164,Cedar Bank,50000.0,More than one loan per business,50000.0,Supported
+208,Targeted,L004126,Cedar Bank,50000.0,Paid before identity check,50000.0,Supported
+209,Targeted,L012974,Cedar Bank,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+210,Targeted,L013884,Cedar Bank,50000.0,Paid before identity check,50000.0,Supported
+211,Targeted,L015685,Elm Capital,50000.0,Loan above 25% of turnover; Not trading by 1 March 2020,0.0,Not fully supported
+212,Targeted,L005618,Elm Capital,50000.0,Loan above 25% of turnover; Not trading by 1 March 2020,24741.35,Not fully supported
+213,Targeted,L010532,Elm Capital,11100.0,Paid before identity check; Paid to a dissolved business,5538.32,Not fully supported
+214,Targeted,L004754,Elm Capital,10707.0,Loan above 25% of turnover; Not trading by 1 March 2020,0.0,Not fully supported
+215,Targeted,L001318,Elm Capital,7575.0,Loan above 25% of turnover; More than one loan per business,7575.0,Supported
+216,Targeted,L010344,Elm Capital,35145.0,Loan above 25% of turnover; Term above 120 months,35145.0,Supported
+217,Targeted,L002429,Elm Capital,50000.0,Paid before identity check,50000.0,Supported
+218,Targeted,L004460,Elm Capital,50000.0,Paid to a dissolved business,50000.0,Supported
+219,Targeted,L008188,Elm Capital,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+220,Targeted,L008491,Elm Capital,50000.0,Paid before identity check,50000.0,Supported
+221,Targeted,L038274,Hazel Bank,55000.0,"Claim less than 60 days after demand; Loan above £50,000",55000.0,Supported
+222,Targeted,L006437,Hazel Bank,50000.0,Paid before identity check,36719.54,Not fully supported
+223,Targeted,L016764,Hazel Bank,50000.0,Not trading by 1 March 2020,50000.0,Supported
+224,Targeted,L021145,Hazel Bank,50000.0,Not trading by 1 March 2020,50000.0,Supported
+225,Targeted,L022711,Hazel Bank,50000.0,Paid before identity check,0.0,Not fully supported
+226,Targeted,L023267,Hazel Bank,50000.0,Paid before identity check,50000.0,Supported
+227,Targeted,L026573,Hazel Bank,50000.0,Paid before identity check,50000.0,Supported
+228,Targeted,L029340,Hazel Bank,50000.0,More than one loan per business,50000.0,Supported
+229,Targeted,L032904,Hazel Bank,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+230,Targeted,L038918,Hazel Bank,50000.0,More than one loan per business,50000.0,Supported
+231,Targeted,L000317,Maple Lending,24800.0,More than one loan per business; Term above 120 months,24800.0,Supported
+232,Targeted,L010236,Maple Lending,50000.0,Paid to a dissolved business,50000.0,Supported
+233,Targeted,L023900,Maple Lending,50000.0,Not trading by 1 March 2020,10838.86,Not fully supported
+234,Targeted,L038217,Maple Lending,48900.0,Not trading by 1 March 2020,14825.26,Not fully supported
+235,Targeted,L003370,Maple Lending,45500.0,Paid before identity check,0.0,Not fully supported
+236,Targeted,L011457,Maple Lending,43500.0,Paid before identity check,35071.51,Not fully supported
+237,Targeted,L039690,Maple Lending,43400.0,Not trading by 1 March 2020,43400.0,Supported
+238,Targeted,L032540,Maple Lending,43000.0,Paid before identity check,43000.0,Supported
+239,Targeted,L007110,Maple Lending,35900.0,More than one loan per business,35900.0,Supported
+240,Targeted,L014014,Maple Lending,35700.0,Paid before identity check,16825.17,Not fully supported
+241,Targeted,L009075,Oak Bank,55000.0,"Loan above £50,000; Paid before identity check",7009.92,Not fully supported
+242,Targeted,L039845,Oak Bank,39234.0,Loan above 25% of turnover; Paid before identity check,39234.0,Supported
+243,Targeted,L009913,Oak Bank,3915.0,Loan above 25% of turnover; More than one loan per business,3915.0,Supported
+244,Targeted,L003978,Oak Bank,50000.0,Paid before identity check,50000.0,Supported
+245,Targeted,L007097,Oak Bank,50000.0,More than one loan per business,50000.0,Supported
+246,Targeted,L014071,Oak Bank,50000.0,Paid before identity check,50000.0,Supported
+247,Targeted,L029978,Oak Bank,50000.0,More than one loan per business,50000.0,Supported
+248,Targeted,L030071,Oak Bank,50000.0,More than one loan per business,50000.0,Supported
+249,Targeted,L036681,Oak Bank,50000.0,Paid before identity check,50000.0,Supported
+250,Targeted,L039269,Oak Bank,50000.0,Paid before identity check,50000.0,Supported
+251,Targeted,L005010,Rowan Finance,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+252,Targeted,L011808,Rowan Finance,50000.0,Paid to a dissolved business,50000.0,Supported
+253,Targeted,L022319,Rowan Finance,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+254,Targeted,L026269,Rowan Finance,50000.0,Not trading by 1 March 2020,0.0,Not fully supported
+255,Targeted,L033809,Rowan Finance,50000.0,Paid before identity check,0.0,Not fully supported
+256,Targeted,L013248,Rowan Finance,41300.0,More than one loan per business,41300.0,Supported
+257,Targeted,L007069,Rowan Finance,37800.0,More than one loan per business,37800.0,Supported
+258,Targeted,L035484,Rowan Finance,36000.0,Paid before identity check,36000.0,Supported
+259,Targeted,L017913,Rowan Finance,31800.0,Paid before identity check,25445.07,Not fully supported
+260,Targeted,L020939,Rowan Finance,48471.0,Loan above 25% of turnover,0.0,Not fully supported

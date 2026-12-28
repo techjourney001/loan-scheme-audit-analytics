@@ -1,0 +1,8 @@
+{
+  "draws": 1000,
+  "true_error_rate": 0.0335,
+  "average_estimate": 0.0334,
+  "upper_limit_covers_truth": 0.983,
+  "average_upper_limit": 0.0642,
+  "estimate_with_targeted_items": 0.1352
+}

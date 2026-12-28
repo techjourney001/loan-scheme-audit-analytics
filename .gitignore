@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Created by: python -m schemeaudit.run
+data/raw/
+output/model/
+
+# Power BI local files
+**/.pbi/

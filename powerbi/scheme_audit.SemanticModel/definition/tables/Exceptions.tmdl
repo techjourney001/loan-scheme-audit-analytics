@@ -1,0 +1,54 @@
+table Exceptions
+	lineageTag: d063b1df-5f82-5b0a-b15c-cf9d834ebf70
+
+	column rule_id
+		dataType: string
+		lineageTag: dd10e224-98bd-55e8-b26c-0fd7eaae79e0
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = User
+
+	column lender
+		dataType: string
+		lineageTag: cdfcd0a1-a40c-5c14-83b8-fec041482f73
+		summarizeBy: none
+		sourceColumn: lender
+
+		annotation SummarizationSetBy = User
+
+	column unit_id
+		dataType: string
+		lineageTag: d587ac7a-fddc-5e9b-a51f-68f9127d3885
+		summarizeBy: none
+		sourceColumn: unit_id
+
+		annotation SummarizationSetBy = User
+
+	column value_at_risk
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 0d6425df-f6c6-5e0a-91ff-b2585a0e1cec
+		summarizeBy: none
+		sourceColumn: value_at_risk
+
+		annotation SummarizationSetBy = User
+
+	column finding
+		dataType: string
+		lineageTag: bcdb7a39-ff39-5eb7-b2c8-4f35bff76199
+		summarizeBy: none
+		sourceColumn: finding
+
+		annotation SummarizationSetBy = User
+
+	partition Exceptions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "model\\exceptions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Headers, {"rule_id", "lender", "unit_id", "value_at_risk", "finding"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"rule_id", type text}, {"lender", type text}, {"unit_id", type text}, {"value_at_risk", type number}, {"finding", type text}}, "en-GB")
+				in
+				    Typed

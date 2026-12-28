@@ -1,0 +1,118 @@
+table Results
+	lineageTag: 3ddce193-a28c-5d51-8c02-658c2460cf02
+
+	/// Loans, claims or returns tested against the rule.
+	measure 'Items checked' = SUM ( Results[checked] )
+		formatString: #,##0
+		lineageTag: a567bdf5-c055-5b9b-9fce-3bca85c4c979
+
+	/// Items that broke a rule.
+	measure 'Breaches found' = SUM ( Results[breaches] )
+		formatString: #,##0
+		lineageTag: 436be8c7-5887-5982-b7d6-3d84b2cbb22a
+
+	/// For one rule at a time. Rules have different populations, so a rate across rules would mean nothing.
+	measure 'Breach rate' = IF ( HASONEVALUE ( Results[rule_id] ), DIVIDE ( [Breaches found], [Items checked] ) )
+		formatString: 0.00%
+		lineageTag: 78a7d50b-809c-5ccd-96e4-fd9f4e5aac7e
+
+	/// Money involved in the breaches. A loan that breaks two rules counts under both.
+	measure 'Value at risk' = SUM ( Results[value_at_risk] )
+		formatString: \£#,##0
+		lineageTag: 00ef5798-2d31-5d48-a32c-3cb303efd3a1
+
+	/// Lender and rule pairs at or above the red limit.
+	measure 'Red results' = CALCULATE ( COUNTROWS ( Results ), Results[status] = "Red" ) + 0
+		formatString: 0
+		lineageTag: 9a8b27f9-e48c-5d17-9d0e-edca787dcb1a
+
+	/// Lender and rule pairs at or above the amber limit.
+	measure 'Amber results' = CALCULATE ( COUNTROWS ( Results ), Results[status] = "Amber" ) + 0
+		formatString: 0
+		lineageTag: f9a5ffe1-75f6-5eb8-9987-e849ceb169da
+
+	/// Status and breach rate for one lender and one rule.
+	measure Result = IF ( HASONEVALUE ( Results[lender] ) && HASONEVALUE ( Results[rule_id] ), SELECTEDVALUE ( Results[status] ) & " " & FORMAT ( [Breach rate], "0.0%" ) )
+		lineageTag: d033bca0-dc63-5f88-bf75-72d83c6be625
+
+	/// Background colour of the matrix.
+	measure 'Result colour' = SWITCH ( SELECTEDVALUE ( Results[status] ), "Red", "#F8D0D0", "Amber", "#FCE8BD", "Green", "#E3F1E5" )
+		lineageTag: 19cdefb8-b69b-5755-8b7e-86a3f8373fb3
+
+	column lender
+		dataType: string
+		lineageTag: 44de0c95-3a76-511b-b3a5-ef39cd6a1639
+		summarizeBy: none
+		sourceColumn: lender
+
+		annotation SummarizationSetBy = User
+
+	column rule_id
+		dataType: string
+		lineageTag: e5bc6f09-7da8-5928-a2ef-a1b435473b0e
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = User
+
+	column checked
+		dataType: int64
+		lineageTag: c52ff79f-17d0-5cbe-8e9f-f232c00930ca
+		summarizeBy: none
+		sourceColumn: checked
+
+		annotation SummarizationSetBy = User
+
+	column breaches
+		dataType: int64
+		lineageTag: 1bd4cd3b-4e05-572e-9675-847efb986be8
+		summarizeBy: none
+		sourceColumn: breaches
+
+		annotation SummarizationSetBy = User
+
+	column value_at_risk
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 4897db39-fbc2-5451-90ff-d1462e763fd1
+		summarizeBy: none
+		sourceColumn: value_at_risk
+
+		annotation SummarizationSetBy = User
+
+	column amber
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 28163a51-3a12-5fa1-867d-3a33be182d0d
+		summarizeBy: none
+		sourceColumn: amber
+
+		annotation SummarizationSetBy = User
+
+	column red
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 9da627c7-fdb2-5704-be2c-57869dfde280
+		summarizeBy: none
+		sourceColumn: red
+
+		annotation SummarizationSetBy = User
+
+	column status
+		dataType: string
+		lineageTag: e26a95a3-a0e6-5662-9879-a436e501e41e
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	partition Results = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "status.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Headers, {"lender", "rule_id", "checked", "breaches", "value_at_risk", "amber", "red", "status"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"lender", type text}, {"rule_id", type text}, {"checked", Int64.Type}, {"breaches", Int64.Type}, {"value_at_risk", type number}, {"amber", type number}, {"red", type number}, {"status", type text}}, "en-GB")
+				in
+				    Typed

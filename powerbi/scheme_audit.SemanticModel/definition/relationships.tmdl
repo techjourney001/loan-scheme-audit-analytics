@@ -1,0 +1,19 @@
+relationship fb25309c-c07c-5ea6-b96f-3a83576a38b0
+	fromColumn: Results.rule_id
+	toColumn: Rules.rule_id
+
+relationship d89bb4d7-dc5f-5cef-8746-4a8dffbb5d20
+	fromColumn: Exceptions.rule_id
+	toColumn: Rules.rule_id
+
+relationship 3b1be27f-540e-5d49-9862-d6b5a68751c1
+	fromColumn: Results.lender
+	toColumn: Lenders.lender
+
+relationship 839d458e-7ee0-53c5-bc95-b5a59fda4f7c
+	fromColumn: Exceptions.lender
+	toColumn: Lenders.lender
+
+relationship 747de705-61b6-5c6f-94e1-c210d66a71a8
+	fromColumn: 'File review'.lender
+	toColumn: Lenders.lender

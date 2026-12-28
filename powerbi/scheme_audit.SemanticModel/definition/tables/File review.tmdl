@@ -1,0 +1,94 @@
+table 'File review'
+	lineageTag: dd727598-4959-597d-af67-52197f909d73
+
+	/// Loans in the sample.
+	measure 'Files opened' = COUNTROWS ( 'File review' )
+		formatString: #,##0
+		lineageTag: a0987f17-8c73-59d4-b0c4-b4ff7a7c0d43
+
+	/// Files that do not support the full loan.
+	measure 'Files with errors' = CALCULATE ( [Files opened], 'File review'[result] <> "Supported" ) + 0
+		formatString: #,##0
+		lineageTag: 455128dc-c35e-5daf-96fc-a4dfe1e52f81
+
+	/// The only rate that may be used for the whole scheme. Targeted files are left out.
+	measure 'Error rate (random files)' = AVERAGEX ( FILTER ( 'File review', 'File review'[sample] = "Random" ), 1 - DIVIDE ( 'File review'[supported_amount], 'File review'[amount] ) )
+		formatString: 0.0%
+		lineageTag: ef737c3a-1207-53b3-a9ce-6c2a0e7cfedf
+
+	column item
+		dataType: int64
+		lineageTag: db318219-0226-5873-9255-decab73ec346
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = User
+
+	column sample
+		dataType: string
+		lineageTag: fe85964b-6bb4-5cea-9ac8-4b980339c1dc
+		summarizeBy: none
+		sourceColumn: sample
+
+		annotation SummarizationSetBy = User
+
+	column loan_id
+		dataType: string
+		lineageTag: 5f4f5929-6e79-5082-9a73-6db0de4fd622
+		summarizeBy: none
+		sourceColumn: loan_id
+
+		annotation SummarizationSetBy = User
+
+	column lender
+		dataType: string
+		lineageTag: 81445f6e-de5c-5d8c-926b-e25796b448b1
+		summarizeBy: none
+		sourceColumn: lender
+
+		annotation SummarizationSetBy = User
+
+	column amount
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 043ad0e8-8413-5aaa-91e3-c23fd70d77b6
+		summarizeBy: none
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = User
+
+	column reason
+		dataType: string
+		lineageTag: 4c9c409a-1f7c-5bc4-8384-00b28c7d1c88
+		summarizeBy: none
+		sourceColumn: reason
+
+		annotation SummarizationSetBy = User
+
+	column supported_amount
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 153529fd-d364-5411-b054-0343ca401128
+		summarizeBy: none
+		sourceColumn: supported_amount
+
+		annotation SummarizationSetBy = User
+
+	column result
+		dataType: string
+		lineageTag: 2e9d0b4e-2d2f-58d8-9438-e1e88f0eeea3
+		summarizeBy: none
+		sourceColumn: result
+
+		annotation SummarizationSetBy = User
+
+	partition 'File review' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "file_review.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Headers, {"item", "sample", "loan_id", "lender", "amount", "reason", "supported_amount", "result"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"item", Int64.Type}, {"sample", type text}, {"loan_id", type text}, {"lender", type text}, {"amount", type number}, {"reason", type text}, {"supported_amount", type number}, {"result", type text}}, "en-GB")
+				in
+				    Typed

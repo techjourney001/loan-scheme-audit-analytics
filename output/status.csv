@@ -1,0 +1,97 @@
+lender,rule_id,clause,rule,critical,checked,breaches,breach_rate,value_at_risk,amber,red,status
+Alder Bank,R01,3.1,"Loan above £50,000",True,10731,6,0.00056,30000.0,0.001,0.005,Green
+Alder Bank,R02,3.2,Loan above 25% of turnover,True,10731,27,0.00252,267912.75,0.01,0.03,Green
+Alder Bank,R03,3.3,Not trading by 1 March 2020,True,10731,20,0.00186,409300.0,0.005,0.015,Green
+Alder Bank,R04,3.4,More than one loan per business,True,10731,39,0.00363,819979.0,0.005,0.015,Green
+Alder Bank,R05,4.1,Interest not 2.5%,False,10731,7,0.00065,2480.5,0.005,0.02,Green
+Alder Bank,R06,4.2,Term above 120 months,False,10731,9,0.00084,230300.0,0.005,0.02,Green
+Alder Bank,R07,5.1,Paid before identity check,True,10731,52,0.00485,1162300.0,0.01,0.03,Green
+Alder Bank,R08,5.2,Paid to a dissolved business,True,10731,2,0.00019,55900.0,0.001,0.005,Green
+Alder Bank,R09,7.1,Claim less than 60 days after demand,False,1005,10,0.00995,237277.79,0.02,0.05,Green
+Alder Bank,R10,7.2,Claim above balance owed,True,1005,3,0.00299,7280.95,0.01,0.03,Green
+Alder Bank,R11,8.1,Monthly return does not match records,False,12,0,0.0,0.0,0.05,0.15,Green
+Alder Bank,R12,8.2,Monthly return sent late,False,12,0,0.0,0.0,0.1,0.25,Green
+Birch Finance,R01,3.1,"Loan above £50,000",True,1958,2,0.00102,10000.0,0.001,0.005,Amber
+Birch Finance,R02,3.2,Loan above 25% of turnover,True,1958,18,0.00919,223238.75,0.01,0.03,Green
+Birch Finance,R03,3.3,Not trading by 1 March 2020,True,1958,7,0.00358,128700.0,0.005,0.015,Green
+Birch Finance,R04,3.4,More than one loan per business,True,1958,4,0.00204,134000.0,0.005,0.015,Green
+Birch Finance,R05,4.1,Interest not 2.5%,False,1958,0,0.0,0.0,0.005,0.02,Green
+Birch Finance,R06,4.2,Term above 120 months,False,1958,3,0.00153,37700.0,0.005,0.02,Green
+Birch Finance,R07,5.1,Paid before identity check,True,1958,68,0.03473,1487700.0,0.01,0.03,Red
+Birch Finance,R08,5.2,Paid to a dissolved business,True,1958,6,0.00306,145700.0,0.001,0.005,Amber
+Birch Finance,R09,7.1,Claim less than 60 days after demand,False,186,1,0.00538,3041.76,0.02,0.05,Green
+Birch Finance,R10,7.2,Claim above balance owed,True,186,1,0.00538,2009.42,0.01,0.03,Green
+Birch Finance,R11,8.1,Monthly return does not match records,False,12,0,0.0,0.0,0.05,0.15,Green
+Birch Finance,R12,8.2,Monthly return sent late,False,12,3,0.25,0.0,0.1,0.25,Red
+Cedar Bank,R01,3.1,"Loan above £50,000",True,8026,2,0.00025,10000.0,0.001,0.005,Green
+Cedar Bank,R02,3.2,Loan above 25% of turnover,True,8026,21,0.00262,259298.75,0.01,0.03,Green
+Cedar Bank,R03,3.3,Not trading by 1 March 2020,True,8026,6,0.00075,172200.0,0.005,0.015,Green
+Cedar Bank,R04,3.4,More than one loan per business,True,8026,29,0.00361,572371.0,0.005,0.015,Green
+Cedar Bank,R05,4.1,Interest not 2.5%,False,8026,201,0.02504,87266.5,0.005,0.02,Red
+Cedar Bank,R06,4.2,Term above 120 months,False,8026,9,0.00112,209700.0,0.005,0.02,Green
+Cedar Bank,R07,5.1,Paid before identity check,True,8026,29,0.00361,704981.0,0.01,0.03,Green
+Cedar Bank,R08,5.2,Paid to a dissolved business,True,8026,2,0.00025,39200.0,0.001,0.005,Green
+Cedar Bank,R09,7.1,Claim less than 60 days after demand,False,739,12,0.01624,313157.66,0.02,0.05,Green
+Cedar Bank,R10,7.2,Claim above balance owed,True,739,7,0.00947,12789.73,0.01,0.03,Green
+Cedar Bank,R11,8.1,Monthly return does not match records,False,12,1,0.08333,1405497.0,0.05,0.15,Amber
+Cedar Bank,R12,8.2,Monthly return sent late,False,12,0,0.0,0.0,0.1,0.25,Green
+Elm Capital,R01,3.1,"Loan above £50,000",True,2816,1,0.00036,5000.0,0.001,0.005,Green
+Elm Capital,R02,3.2,Loan above 25% of turnover,True,2816,69,0.0245,826949.75,0.01,0.03,Amber
+Elm Capital,R03,3.3,Not trading by 1 March 2020,True,2816,53,0.01882,1482407.0,0.005,0.015,Red
+Elm Capital,R04,3.4,More than one loan per business,True,2816,5,0.00178,131095.0,0.005,0.015,Green
+Elm Capital,R05,4.1,Interest not 2.5%,False,2816,1,0.00036,207.5,0.005,0.02,Green
+Elm Capital,R06,4.2,Term above 120 months,False,2816,9,0.0032,237645.0,0.005,0.02,Green
+Elm Capital,R07,5.1,Paid before identity check,True,2816,53,0.01882,1281300.0,0.01,0.03,Amber
+Elm Capital,R08,5.2,Paid to a dissolved business,True,2816,19,0.00675,481300.0,0.001,0.005,Red
+Elm Capital,R09,7.1,Claim less than 60 days after demand,False,237,4,0.01688,77635.22,0.02,0.05,Green
+Elm Capital,R10,7.2,Claim above balance owed,True,237,8,0.03376,16903.82,0.01,0.03,Red
+Elm Capital,R11,8.1,Monthly return does not match records,False,12,0,0.0,0.0,0.05,0.15,Green
+Elm Capital,R12,8.2,Monthly return sent late,False,12,0,0.0,0.0,0.1,0.25,Green
+Hazel Bank,R01,3.1,"Loan above £50,000",True,6520,3,0.00046,15000.0,0.001,0.005,Green
+Hazel Bank,R02,3.2,Loan above 25% of turnover,True,6520,26,0.00399,360045.0,0.01,0.03,Green
+Hazel Bank,R03,3.3,Not trading by 1 March 2020,True,6520,11,0.00169,305200.0,0.005,0.015,Green
+Hazel Bank,R04,3.4,More than one loan per business,True,6520,28,0.00429,588221.0,0.005,0.015,Green
+Hazel Bank,R05,4.1,Interest not 2.5%,False,6520,9,0.00138,2420.0,0.005,0.02,Green
+Hazel Bank,R06,4.2,Term above 120 months,False,6520,8,0.00123,205800.0,0.005,0.02,Green
+Hazel Bank,R07,5.1,Paid before identity check,True,6520,31,0.00475,685400.0,0.01,0.03,Green
+Hazel Bank,R08,5.2,Paid to a dissolved business,True,6520,3,0.00046,44600.0,0.001,0.005,Green
+Hazel Bank,R09,7.1,Claim less than 60 days after demand,False,573,23,0.04014,426148.41,0.02,0.05,Amber
+Hazel Bank,R10,7.2,Claim above balance owed,True,573,5,0.00873,3691.93,0.01,0.03,Green
+Hazel Bank,R11,8.1,Monthly return does not match records,False,12,0,0.0,0.0,0.05,0.15,Green
+Hazel Bank,R12,8.2,Monthly return sent late,False,12,0,0.0,0.0,0.1,0.25,Green
+Maple Lending,R01,3.1,"Loan above £50,000",True,2416,1,0.00041,5000.0,0.001,0.005,Green
+Maple Lending,R02,3.2,Loan above 25% of turnover,True,2416,15,0.00621,184645.0,0.01,0.03,Green
+Maple Lending,R03,3.3,Not trading by 1 March 2020,True,2416,16,0.00662,339800.0,0.005,0.015,Amber
+Maple Lending,R04,3.4,More than one loan per business,True,2416,12,0.00497,191718.0,0.005,0.015,Green
+Maple Lending,R05,4.1,Interest not 2.5%,False,2416,4,0.00166,2537.0,0.005,0.02,Green
+Maple Lending,R06,4.2,Term above 120 months,False,2416,2,0.00083,61400.0,0.005,0.02,Green
+Maple Lending,R07,5.1,Paid before identity check,True,2416,11,0.00455,287500.0,0.01,0.03,Green
+Maple Lending,R08,5.2,Paid to a dissolved business,True,2416,3,0.00124,75100.0,0.001,0.005,Amber
+Maple Lending,R09,7.1,Claim less than 60 days after demand,False,232,3,0.01293,68811.27,0.02,0.05,Green
+Maple Lending,R10,7.2,Claim above balance owed,True,232,2,0.00862,8655.48,0.01,0.03,Green
+Maple Lending,R11,8.1,Monthly return does not match records,False,12,3,0.25,547117.0,0.05,0.15,Red
+Maple Lending,R12,8.2,Monthly return sent late,False,12,0,0.0,0.0,0.1,0.25,Green
+Oak Bank,R01,3.1,"Loan above £50,000",True,5616,6,0.00107,30000.0,0.001,0.005,Amber
+Oak Bank,R02,3.2,Loan above 25% of turnover,True,5616,17,0.00303,142535.0,0.01,0.03,Green
+Oak Bank,R03,3.3,Not trading by 1 March 2020,True,5616,5,0.00089,94100.0,0.005,0.015,Green
+Oak Bank,R04,3.4,More than one loan per business,True,5616,25,0.00445,490842.0,0.005,0.015,Green
+Oak Bank,R05,4.1,Interest not 2.5%,False,5616,5,0.00089,3050.5,0.005,0.02,Green
+Oak Bank,R06,4.2,Term above 120 months,False,5616,7,0.00125,140000.0,0.005,0.02,Green
+Oak Bank,R07,5.1,Paid before identity check,True,5616,16,0.00285,535434.0,0.01,0.03,Green
+Oak Bank,R08,5.2,Paid to a dissolved business,True,5616,1,0.00018,12400.0,0.001,0.005,Green
+Oak Bank,R09,7.1,Claim less than 60 days after demand,False,495,3,0.00606,53965.26,0.02,0.05,Green
+Oak Bank,R10,7.2,Claim above balance owed,True,495,3,0.00606,4908.67,0.01,0.03,Green
+Oak Bank,R11,8.1,Monthly return does not match records,False,12,0,0.0,0.0,0.05,0.15,Green
+Oak Bank,R12,8.2,Monthly return sent late,False,12,0,0.0,0.0,0.1,0.25,Green
+Rowan Finance,R01,3.1,"Loan above £50,000",True,1917,1,0.00052,5000.0,0.001,0.005,Green
+Rowan Finance,R02,3.2,Loan above 25% of turnover,True,1917,22,0.01148,288848.0,0.01,0.03,Amber
+Rowan Finance,R03,3.3,Not trading by 1 March 2020,True,1917,8,0.00417,200100.0,0.005,0.015,Green
+Rowan Finance,R04,3.4,More than one loan per business,True,1917,8,0.00417,144249.0,0.005,0.015,Green
+Rowan Finance,R05,4.1,Interest not 2.5%,False,1917,13,0.00678,7374.27,0.005,0.02,Amber
+Rowan Finance,R06,4.2,Term above 120 months,False,1917,5,0.00261,135200.0,0.005,0.02,Green
+Rowan Finance,R07,5.1,Paid before identity check,True,1917,12,0.00626,226400.0,0.01,0.03,Green
+Rowan Finance,R08,5.2,Paid to a dissolved business,True,1917,1,0.00052,50000.0,0.001,0.005,Green
+Rowan Finance,R09,7.1,Claim less than 60 days after demand,False,164,3,0.01829,72642.56,0.02,0.05,Green
+Rowan Finance,R10,7.2,Claim above balance owed,True,164,0,0.0,0.0,0.01,0.03,Green
+Rowan Finance,R11,8.1,Monthly return does not match records,False,12,0,0.0,0.0,0.05,0.15,Green
+Rowan Finance,R12,8.2,Monthly return sent late,False,12,10,0.83333,0.0,0.1,0.25,Red
